@@ -125,21 +125,8 @@ Backend:  Node.js + Express + Zod validation
 Database: Supabase (PostgreSQL)
 Auth:     JWT (HttpOnly cookies)
 AI/RAG:   Google Gemini API
-Deploy:   Vercel (frontend) + Railway (backend)
+Deploy:   Vercel (frontend) + Render (backend)
 ```
 
 ---
 
-## 🚀 Deploy to Production
-
-### Backend → Railway
-1. Push backend folder to GitHub
-2. Go to [railway.app](https://railway.app) → New Project → Deploy from GitHub
-3. Add all environment variables from `.env`
-4. Add `FRONTEND_URL=https://your-vercel-app.vercel.app`
-
-### Frontend → Vercel
-1. Push frontend folder to GitHub
-2. Go to [vercel.com](https://vercel.com) → New Project → Import
-3. Add env variable: `VITE_API_URL=https://your-railway-backend.railway.app`
-4. Deploy!
