@@ -1,0 +1,409 @@
+2026-04-01T05:47:34.981Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T05:56:43.919Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T06:33:46.679Z [[31merror[39m]: Invalid credentials or role mismatch.
+2026-04-01T06:34:30.917Z [[31merror[39m]: Invalid credentials or role mismatch.
+2026-04-01T06:43:58.396Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T06:48:26.148Z [[31merror[39m]: Invalid credentials or role mismatch.
+2026-04-01T06:58:04.954Z [[31merror[39m]: Invalid credentials or role mismatch.
+2026-04-01T07:07:03.575Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T07:07:10.154Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T07:07:44.302Z [[31merror[39m]: Invalid credentials or role mismatch.
+2026-04-01T07:08:02.456Z [[31merror[39m]: Invalid credentials or role mismatch.
+2026-04-01T07:09:35.900Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T07:09:37.903Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T07:11:23.330Z [[31merror[39m]: Invalid credentials or role mismatch.
+2026-04-01T07:11:25.772Z [[31merror[39m]: Invalid credentials or role mismatch.
+2026-04-01T07:11:26.198Z [[31merror[39m]: Invalid credentials or role mismatch.
+2026-04-01T07:11:27.300Z [[31merror[39m]: Invalid credentials or role mismatch.
+2026-04-01T07:11:27.765Z [[31merror[39m]: Invalid credentials or role mismatch.
+2026-04-01T07:13:09.519Z [[31merror[39m]: Invalid credentials or role mismatch.
+2026-04-01T07:21:13.714Z [[31merror[39m]: Invalid credentials or role mismatch.
+2026-04-01T07:35:11.038Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T07:44:18.694Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async embedContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:1251:22)
+    at async generateEmbedding (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:35:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:91:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T07:44:19.100Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async generateContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:832:22)
+    at async getAIRanking (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:197:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:142:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T07:47:36.912Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async embedContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:1251:22)
+    at async generateEmbedding (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:35:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:91:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T07:47:37.339Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async generateContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:832:22)
+    at async getAIRanking (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:197:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:142:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T07:55:35.780Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T07:55:39.720Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T07:59:17.443Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async embedContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:1251:22)
+    at async generateEmbedding (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:35:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:91:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T07:59:17.572Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async generateContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:832:22)
+    at async getAIRanking (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:197:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:142:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T08:07:59.805Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T08:08:02.463Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T08:11:05.239Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async embedContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:1251:22)
+    at async generateEmbedding (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:35:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:91:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T08:11:05.533Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async generateContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:832:22)
+    at async getAIRanking (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:216:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:161:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T08:20:48.280Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T08:21:08.744Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async embedContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:1251:22)
+    at async generateEmbedding (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:35:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:91:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T08:21:09.043Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async generateContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:832:22)
+    at async getAIRanking (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:216:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:161:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T08:40:40.723Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async embedContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:1251:22)
+    at async generateEmbedding (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:35:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:91:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T08:40:40.861Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async generateContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:832:22)
+    at async getAIRanking (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:216:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:161:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T08:42:49.648Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T08:43:15.089Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T08:43:37.724Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async embedContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:1251:22)
+    at async generateEmbedding (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:35:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:91:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T08:43:38.045Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async generateContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:832:22)
+    at async getAIRanking (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:231:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:176:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T08:57:16.398Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async embedContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:1251:22)
+    at async generateEmbedding (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:35:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:91:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T08:57:16.691Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async generateContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:832:22)
+    at async getAIRanking (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:231:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:176:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T08:58:06.311Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async embedContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:1251:22)
+    at async generateEmbedding (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:35:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:91:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T08:58:06.441Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async generateContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:832:22)
+    at async getAIRanking (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:231:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:176:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T08:58:18.292Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T09:05:51.380Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async embedContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:1251:22)
+    at async generateEmbedding (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:35:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:91:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T09:05:51.667Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async generateContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:832:22)
+    at async getAIRanking (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:231:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:176:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T09:19:53.241Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async embedContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:1251:22)
+    at async generateEmbedding (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:35:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:91:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T09:19:53.569Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async generateContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:832:22)
+    at async getAIRanking (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:231:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:176:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T12:46:37.028Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T12:48:22.911Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async embedContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:1251:22)
+    at async generateEmbedding (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:35:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:91:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T12:48:23.420Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async generateContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:832:22)
+    at async getAIRanking (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:231:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:176:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T12:48:24.197Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async embedContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:1251:22)
+    at async generateEmbedding (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:35:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:91:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T12:48:24.486Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async generateContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:832:22)
+    at async getAIRanking (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:231:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:176:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T12:48:43.587Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async embedContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:1251:22)
+    at async generateEmbedding (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:35:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:91:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T12:48:43.720Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async generateContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:832:22)
+    at async getAIRanking (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:231:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:176:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T12:48:44.613Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async embedContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:1251:22)
+    at async generateEmbedding (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:35:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:91:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T12:48:44.724Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async generateContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:832:22)
+    at async getAIRanking (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:231:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:176:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T12:48:45.425Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async embedContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:1251:22)
+    at async generateEmbedding (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:35:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:91:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T12:48:45.538Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async generateContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:832:22)
+    at async getAIRanking (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:231:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:176:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T12:48:46.235Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async embedContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:1251:22)
+    at async generateEmbedding (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:35:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:91:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T12:48:46.353Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async generateContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:832:22)
+    at async getAIRanking (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:231:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:176:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T12:50:28.931Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/text-embedding-004:embedContent: [404 Not Found] models/text-embedding-004 is not found for API version v1beta, or is not supported for embedContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async embedContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:1251:22)
+    at async generateEmbedding (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:35:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:91:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T12:50:29.380Z [[31merror[39m]: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at handleResponseNotOk (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:414:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async makeRequest (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:387:9)
+    at async generateContent (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\@google\generative-ai\dist\index.js:832:22)
+    at async getAIRanking (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:231:20)
+    at async Object.getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.service.js:176:25)
+    at async getRecommendations (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\recommendations\recommendation.controller.js:11:18)
+2026-04-01T13:13:35.943Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T13:14:00.882Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T13:15:34.851Z [[31merror[39m]: AI failed:
+2026-04-01T13:22:20.401Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T13:23:14.880Z [[31merror[39m]: AI failed:
+2026-04-01T13:27:15.790Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T13:28:41.922Z [[31merror[39m]: AI failed:
+2026-04-01T13:45:33.896Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T13:45:46.529Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T13:46:34.975Z [[31merror[39m]: AI failed:
+2026-04-01T13:48:08.587Z [[31merror[39m]: AI failed:
+2026-04-01T13:49:36.450Z [[31merror[39m]: AI failed:
+2026-04-01T13:55:33.578Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T13:55:37.944Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T13:55:58.473Z [[31merror[39m]: AI failed:
+2026-04-01T15:10:35.442Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T15:11:28.218Z [[31merror[39m]: AI insight failed:
+2026-04-01T15:20:12.760Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T15:24:52.093Z [[31merror[39m]: AI failed:
+2026-04-01T15:28:27.601Z [[31merror[39m]: AI failed:
+2026-04-01T15:28:28.511Z [[31merror[39m]: AI failed:
+2026-04-01T15:31:56.206Z [[31merror[39m]: AI failed:
+2026-04-01T15:39:00.724Z [[31merror[39m]: AI failed:
+2026-04-01T15:48:32.957Z [[31merror[39m]: AI failed:
+2026-04-01T15:49:44.167Z [[31merror[39m]: AI failed:
+2026-04-01T15:56:24.111Z [[31merror[39m]: AI failed:
+2026-04-01T16:02:04.296Z [[31merror[39m]: AI failed:
+2026-04-01T16:09:56.088Z [[31merror[39m]: AI failed:
+2026-04-01T16:13:26.176Z [[31merror[39m]: AI failed:
+2026-04-01T16:28:28.772Z [[31merror[39m]: AI failed:
+2026-04-01T16:28:52.003Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:28:56.997Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:29:12.107Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:29:12.110Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:29:12.141Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:29:12.535Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:29:12.715Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:29:12.717Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:29:12.884Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:29:12.941Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:29:13.147Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:29:13.447Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:29:13.615Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:29:13.798Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:29:13.927Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:29:14.139Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:29:14.227Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:29:14.442Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:35:15.346Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:35:29.593Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:41:37.154Z [[31merror[39m]: AI failed:
+2026-04-01T16:41:53.855Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T16:48:13.404Z [[31merror[39m]: AI failed:
+2026-04-01T16:51:08.633Z [[31merror[39m]: AI failed:
+2026-04-01T16:51:49.949Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T17:19:30.845Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
+2026-04-01T17:20:37.381Z [[31merror[39m]: AI failed:
+2026-04-01T17:20:50.189Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T17:20:59.526Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T17:21:00.599Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T17:22:53.803Z [[31merror[39m]: AI failed:
+2026-04-01T17:30:41.259Z [[31merror[39m]: ZodError: [
+  {
+    "code": "too_small",
+    "minimum": 6,
+    "type": "string",
+    "inclusive": true,
+    "exact": false,
+    "message": "String must contain at least 6 character(s)",
+    "path": [
+      "password"
+    ]
+  }
+]
+    at get error (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\zod\v3\types.cjs:45:31)
+    at ZodObject.parse (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\zod\v3\types.cjs:120:22)
+    at login (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\src\modules\auth\auth.controller.js:12:30)
+    at Layer.handle [as handle_request] (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\express\lib\router\layer.js:95:5)
+    at next (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\express\lib\router\route.js:149:13)
+    at Route.dispatch (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\express\lib\router\route.js:119:3)
+    at Layer.handle [as handle_request] (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\express\lib\router\layer.js:95:5)
+    at C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\express\lib\router\index.js:284:15
+    at Function.process_params (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\express\lib\router\index.js:346:12)
+    at next (C:\Users\Sakib Attar\Downloads\mentorque (1)\mentorque\backend\node_modules\express\lib\router\index.js:280:10)
+2026-04-01T17:36:40.558Z [[31merror[39m]: AI failed:
+2026-04-01T17:37:33.292Z [[31merror[39m]: AI failed:
+2026-04-01T17:38:27.072Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T17:38:32.278Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T17:39:00.334Z [[31merror[39m]: AI failed:
+2026-04-01T17:39:15.959Z [[31merror[39m]: Mentor already has a call at this time.
+2026-04-01T17:44:04.750Z [[32minfo[39m]: 🚀 MentorQue backend running on port 5000
